@@ -1,8 +1,8 @@
 # Users:
-## Authentication:
+### Authentication:
 * Users should be able to log in with hashed passwords.
 * Users should be able to log in as a demo user, log in with their credentials, or create new accounts with validations on forms.
-## Profile:
+### Profile:
 * Users have crud on their biography and profile pictures.
 
 # Bookings:
@@ -19,3 +19,8 @@
 * Users should be able to see all reviews on a listing.
 * Users should be able to write their own review and leave a rating.
 * Users should be able to edit and remove their reviews.
+
+# Stretch Goals:
+* Maps API integrated with nearby listings.
+* Live chat between host and users using web sockets.
+* AWS3 Buckets utilized for storing and retrieving data.
