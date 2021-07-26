@@ -1,0 +1,21 @@
+# Users:
+## Authentication:
+* Users should be able to log in with hashed passwords.
+* Users should be able to log in as a demo user, log in with their credentials, or create new accounts with validations on forms.
+## Profile:
+* Users have crud on their biography and profile pictures.
+
+# Bookings:
+* Users should be able to view their current bookings.
+* Users should be able to create new bookings.
+* Users should be able to edit and cancel current bookings. 
+
+# Spots:
+* Users should be able to see current listings that are available.
+* Users should be able to filter these listings by price, available rooms, and more.
+* When a user makes a booking, the spot should not be displayed among available listings.
+
+# Reviews:
+* Users should be able to see all reviews on a listing.
+* Users should be able to write their own review and leave a rating.
+* Users should be able to edit and remove their reviews.
