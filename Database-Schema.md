@@ -1,1 +1,1 @@
-.
+https://dbdiagram.io/d/60ff1a4428da596eb54e3281
